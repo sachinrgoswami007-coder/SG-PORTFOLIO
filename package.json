@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "echo 'Building Sachin Goswami Portfolio... Static Site Ready.'",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },

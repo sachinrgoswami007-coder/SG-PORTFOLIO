@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sachin Rajendra Goswami | AI & ML Engineer & Developer</title>
+  <meta name="description" content="Portfolio of Sachin Rajendra Goswami - TE Computer Science (AI & ML) student at A. P. Shah Institute of Technology, Thane. Hackathon Winner, AI/ML Developer & Freelance Web Specialist." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- Chart.js for Health Tracker Graphs -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Ambient Glow & Canvas Particles -->
+  <canvas id="particle-canvas"></canvas>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <!-- Animated Engineering Gears Background -->
+  <div class="gears-bg-container">
+    <div class="gear-layer gear-layer-right"></div>
+    <div class="gear-layer gear-layer-left"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-accent">&lt;</span>Sachin<span class="logo-accent">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects & Freelance</a>
+        <a href="#health-demo" class="nav-link demo-highlight"><i class="fa-solid fa-heart-pulse"></i> Live AI Health Demo</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link nav-btn">Contact Me</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="status-badge pulse">
+          <span class="pulse-dot"></span>
+          Available for AI/ML Projects & Web Development
+        </div>
+        
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Sachin Goswami</span>
+        </h1>
+        
+        <p class="hero-subtitle">
+          Third Year Engineering Student in <strong>CSE (Artificial Intelligence & Machine Learning)</strong> at 
+          <span class="highlight-school">A. P. Shah Institute of Technology, Thane</span>.
+        </p>
+
+        <div class="hero-tags">
+          <span class="tag"><i class="fa-solid fa-brain"></i> AI & Machine Learning</span>
+          <span class="tag"><i class="fa-solid fa-trophy"></i> Hackathon Innovator</span>
+          <span class="tag"><i class="fa-solid fa-code"></i> Freelance Web Developer</span>
+          <span class="tag"><i class="fa-solid fa-mobile-screen"></i> Flutter Dev</span>
+        </div>
+
+        <p class="hero-bio">
+          Passionate about transforming complex challenges into intelligent web & mobile applications. Experienced in developing computer vision systems, health-tech diagnostic analyzers, and high-conversion client websites.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-briefcase"></i> Explore Work</a>
+          <a href="#resume" class="btn btn-secondary"><i class="fa-solid fa-eye"></i> View Resume</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/sachingoswami" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/in/sachingoswami" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:sachin.rgoswami007@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:+919324362165" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="profile-card-wrapper">
+          <div class="profile-card">
+            <div class="profile-header">
+              <div class="avatar-ring">
+                <div class="avatar-inner">
+                  <img src="profile.jpg" alt="Sachin Rajendra Goswami" class="avatar-img" />
+                </div>
+              </div>
+              <div class="profile-info">
+                <h3>Sachin R. Goswami</h3>
+                <p>21 Years • TE CSE (AI & ML)</p>
+                <p class="location"><i class="fa-solid fa-location-dot"></i> Thane / Mumbai, India</p>
+              </div>
+            </div>
+
+            <div class="stat-grid">
+              <div class="stat-box">
+                <span class="stat-num" data-target="2">0</span>
+                <span class="stat-label">Hackathons</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">Projects Built</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" data-target="1">0</span>
+                <span class="stat-label">Client Website</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" data-target="100">0</span><span class="stat-plus">%</span>
+                <span class="stat-label">Dedication</span>
+              </div>
+            </div>
+
+            <div class="profile-code-snippet">
+              <div class="code-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="code-title">sachin_profile.py</span>
+              </div>
+              <pre><code><span class="kw">class</span> <span class="cls">Developer</span>:
+    name = <span class="str">"Sachin Rajendra Goswami"</span>
+    age = <span class="num">21</span>
+    college = <span class="str">"APSIT Thane"</span>
+    branch = <span class="str">"CSE (AI & ML)"</span>
+    year = <span class="str">"TE (Third Year)"</span>
+    passion = [<span class="str">"Building AI Systems"</span>, <span class="str">"Shipping Fast"</span>, <span class="str">"Clean Architecture"</span>]</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">BACKGROUND & PASSION</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card main-about">
+          <div class="about-portrait-wrapper">
+            <img src="profile.jpg" alt="Sachin Rajendra Goswami Profile" class="about-portrait-img" />
+            <div>
+              <h3><i class="fa-solid fa-brain"></i> ENGINEERING MINDSET AND VISION</h3>
+              <p style="margin-bottom: 0;"><strong>Sachin Rajendra Goswami</strong> &bull; 21 Years Old &bull; TE CSE (AI & ML)</p>
+            </div>
+          </div>
+          <p>
+            I am a 21-year-old Third Year Engineering student pursuing <strong>B.E. in Computer Science (AI & ML)</strong> at <strong>A. P. Shah Institute of Technology (APSIT), Thane</strong>. My core strength lies in bridging cutting-edge Artificial Intelligence with real-world human needs.
+          </p>
+          <p>
+            Rather than just building models in isolation, I focus on the entire engineering lifecycle—from designing robust data pipelines and training intelligent machine learning algorithms to embedding them into responsive, production-grade applications.
+          </p>
+          <p>
+            Technically, I excel at the intersection of applied AI, computer vision, and modern full-stack development. I specialize in creating intuitive interfaces backed by scalable server architectures and optimized databases, ensuring complex AI functionalities operate seamlessly. With a strong commitment to clean code, computational efficiency, and continuous learning, I build digital tools that deliver reliable performance and meaningful utility.
+          </p>
+          <div class="education-badge">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <strong>Bachelor of Engineering (B.E.) in CSE (AI & ML)</strong>
+              <span>A. P. Shah Institute of Technology, Thane • Mumbai University (2025–Present)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-card pillars">
+          <h3><i class="fa-solid fa-compass"></i> Core Pillars & Focus</h3>
+          <ul class="pillar-list">
+            <li>
+              <div class="pillar-icon"><i class="fa-solid fa-microchip"></i></div>
+              <div>
+                <strong>Systems & AI Integration</strong>
+                <p>Exploring machine learning models, computer vision pipelines, and system optimization.</p>
+              </div>
+            </li>
+            <li>
+              <div class="pillar-icon"><i class="fa-solid fa-heart-circle-check"></i></div>
+              <div>
+                <strong>HealthTech Innovation</strong>
+                <p>Creating digital health solutions that simplify medical reports, patient monitoring, and habit tracking.</p>
+              </div>
+            </li>
+            <li>
+              <div class="pillar-icon"><i class="fa-solid fa-laptop-code"></i></div>
+              <div>
+                <strong>Freelance & Client Delivery</strong>
+                <p>Developing high-performing web platforms for local businesses and modern enterprises.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">MY TOOLKIT</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-code"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <div class="skill-badge"><i class="fa-brands fa-python"></i> Python (Basic/AI)</div>
+            <div class="skill-badge"><i class="fa-solid fa-c"></i> C (Intermediate)</div>
+            <div class="skill-badge"><i class="fa-brands fa-java"></i> Java (Basic)</div>
+            <div class="skill-badge"><i class="fa-solid fa-code"></i> Dart</div>
+            <div class="skill-badge"><i class="fa-brands fa-html5"></i> HTML5 / CSS3 / JS</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-cubes"></i>
+            <h3>Frameworks & Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <div class="skill-badge"><i class="fa-mobile-retro"></i> Flutter (Intermediate)</div>
+            <div class="skill-badge"><i class="fa-solid fa-eye"></i> OpenCV</div>
+            <div class="skill-badge"><i class="fa-brands fa-git-alt"></i> Git / GitHub</div>
+            <div class="skill-badge"><i class="fa-brands fa-fedora"></i> Linux (Fedora)</div>
+            <div class="skill-badge"><i class="fa-solid fa-network-wired"></i> REST APIs</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-layer-group"></i>
+            <h3>Core CS & AI Domains</h3>
+          </div>
+          <div class="skill-tags">
+            <div class="skill-badge"><i class="fa-solid fa-diagram-project"></i> Data Structures & Algorithms</div>
+            <div class="skill-badge"><i class="fa-solid fa-microchip"></i> Operating Systems</div>
+            <div class="skill-badge"><i class="fa-solid fa-network-wired"></i> Computer Networks</div>
+            <div class="skill-badge"><i class="fa-solid fa-robot"></i> Machine Learning</div>
+            <div class="skill-badge"><i class="fa-solid fa-camera"></i> Computer Vision</div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Creative & 3D Design</h3>
+          </div>
+          <div class="skill-tags">
+            <div class="skill-badge"><i class="fa-solid fa-cube"></i> Blender 3D (Intermediate)</div>
+            <div class="skill-badge"><i class="fa-solid fa-pen-nib"></i> Graphic Design (Basic)</div>
+            <div class="skill-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> UI/UX Prototyping</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">PORTFOLIO WORK</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects & Freelance Work</span></h2>
+        <p class="section-desc">Including Hackathon Innovations & Client Solutions</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="hackathon"><i class="fa-solid fa-trophy"></i> Hackathons</button>
+        <button class="filter-btn" data-filter="freelance"><i class="fa-solid fa-store"></i> Freelance Work</button>
+        <button class="filter-btn" data-filter="aiml"><i class="fa-solid fa-brain"></i> AI / Computer Vision</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: AI Health Report Analyzer (Hackathon 1) -->
+        <div class="project-card featured" data-category="hackathon aiml">
+          <div class="project-banner hackathon-banner">
+            <div class="project-badge hackathon-badge"><i class="fa-solid fa-trophy"></i> Hackathon Innovation #1</div>
+            <div class="project-icon"><i class="fa-solid fa-file-medical-pulse"></i></div>
+          </div>
+
+          <div class="project-body">
+            <span class="project-category-tag">HealthTech • OCR • AI Analytics</span>
+            <h3 class="project-title">AI-Powered Digital Health Report Analyzer & Patient Health Tracker</h3>
+            
+            <div class="problem-box">
+              <strong><i class="fa-solid fa-circle-exclamation"></i> Problem Statement:</strong>
+              <p>Healthcare test reports are often stored as paper documents or scattered across platforms, making tracking history difficult. Patients struggle to interpret lab values and miss follow-up tests due to lack of timely reminders.</p>
+            </div>
+
+            <div class="solution-box">
+              <strong><i class="fa-solid fa-lightbulb"></i> Solution & Key Features:</strong>
+              <ul>
+                <li><strong>Patient Profile Creation:</strong> Age, gender, height, weight, medical conditions & health history.</li>
+                <li><strong>Report Upload & OCR Data Extraction:</strong> PDF/Image upload with AI OCR auto-extraction of medical parameters.</li>
+                <li><strong>Health Report Analysis:</strong> Age/gender reference range matching with risk tiers (<em>Normal</em>, <em>Needs Attention</em>, <em>Serious Consultation Recommended</em>).</li>
+                <li><strong>Graphical Dashboard:</strong> Interactive trend lines tracking health parameters over time.</li>
+                <li><strong>Personalized AI Health Advice:</strong> Lifestyle, dietary, hydration, and sleep tips with medical disclaimer.</li>
+                <li><strong>Smart Alerts & Reminders:</strong> Scheduled follow-up notifications and periodic check-up reminders.</li>
+              </ul>
+            </div>
+
+            <div class="project-tech-stack">
+              <span>Python</span>
+              <span>OCR / Vision</span>
+              <span>Machine Learning</span>
+              <span>ChartJS</span>
+              <span>REST APIs</span>
+              <span>Web Platform</span>
+            </div>
+
+            <div class="project-actions">
+              <a href="#health-demo" class="btn btn-glow btn-sm"><i class="fa-solid fa-play"></i> Launch Interactive Demo</a>
+              <button class="btn btn-secondary btn-sm open-modal-btn" data-modal="modal-health"><i class="fa-solid fa-info-circle"></i> Full Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Late-Night Eating & Lifestyle Tracker (Hackathon 2) -->
+        <div class="project-card featured" data-category="hackathon aiml">
+          <div class="project-banner hackathon-banner-2">
+            <div class="project-badge hackathon-badge"><i class="fa-solid fa-trophy"></i> Hackathon Innovation #2</div>
+            <div class="project-icon"><i class="fa-solid fa-utensils"></i></div>
+          </div>
+
+          <div class="project-body">
+            <span class="project-category-tag">Preventive Health • Behavioral AI</span>
+            <h3 class="project-title">Intelligent Late-Night Eating & Lifestyle Habit Tracker</h3>
+            
+            <div class="punchline-card">
+              <i class="fa-solid fa-quote-left"></i>
+              <p>"Late-night eating is strongly linked to Non-Communicable Diseases like obesity, diabetes, and heart disease. However, there is currently no intelligent system that tracks and analyzes these habits."</p>
+              <span class="punchline-highlight">👉 "This leads to unhealthy lifestyles without awareness."</span>
+            </div>
+
+            <div class="solution-box">
+              <strong><i class="fa-solid fa-shield-halved"></i> Key Capabilities:</strong>
+              <ul>
+                <li>Automated meal logging and timestamp analysis for irregular late-night eating patterns.</li>
+                <li>NCD Risk Scoring (Calculates cumulative risk for metabolic syndrome & diabetes).</li>
+                <li>Smart contextual nudge engine to discourage high-glycemic late midnight snacks.</li>
+                <li>Visual habit streak calendars and night-eating frequency graphs.</li>
+              </ul>
+            </div>
+
+            <div class="project-tech-stack">
+              <span>Python</span>
+              <span>Data Analytics</span>
+              <span>Behavioral AI</span>
+              <span>HTML5/CSS3</span>
+              <span>Chart.js</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-secondary btn-sm open-modal-btn" data-modal="modal-latenight"><i class="fa-solid fa-circle-info"></i> View Architecture</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: A1 Padmavaiti Mobile Shop (Freelance) -->
+        <div class="project-card client-project" data-category="freelance">
+          <div class="project-banner freelance-banner">
+            <div class="project-badge freelance-badge"><i class="fa-solid fa-star"></i> Client Freelance Website</div>
+            <div class="project-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          </div>
+
+          <div class="project-body">
+            <span class="project-category-tag">Client Project • E-Commerce & Retail</span>
+            <h3 class="project-title">A1 Padmavaiti Mobile Shop</h3>
+            <p class="project-short-desc">
+              Custom-built commercial website for <strong>A1 Padmavaiti Mobile Shop</strong>. Features a modern product showcase for smartphones & accessories, live inventory query, service booking, and quick WhatsApp client connection.
+            </p>
+
+            <div class="project-highlights">
+              <div class="ph-item"><i class="fa-solid fa-check"></i> Responsive Mobile & Laptop UI</div>
+              <div class="ph-item"><i class="fa-solid fa-check"></i> Live Smartphone Catalog</div>
+              <div class="ph-item"><i class="fa-solid fa-check"></i> Repair Booking System</div>
+              <div class="ph-item"><i class="fa-solid fa-check"></i> Direct WhatsApp Inquiry</div>
+            </div>
+
+            <div class="project-tech-stack">
+              <span>HTML5 / CSS3</span>
+              <span>JavaScript</span>
+              <span>Responsive Web</span>
+              <span>UI/UX Design</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-primary btn-sm open-modal-btn" data-modal="modal-padmavaiti"><i class="fa-solid fa-eye"></i> View Case Study</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Air Canvas -->
+        <div class="project-card" data-category="aiml">
+          <div class="project-banner aiml-banner">
+            <div class="project-icon"><i class="fa-solid fa-paintbrush"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="project-category-tag">Computer Vision • OpenCV</span>
+            <h3 class="project-title">Air Canvas (Gesture Drawing Board)</h3>
+            <p class="project-short-desc">
+              Designed and implemented a computer vision-based virtual drawing board allowing users to draw on-screen using hand gestures via webcam with real-time contour tracking.
+            </p>
+            <div class="project-tech-stack">
+              <span>Python</span>
+              <span>OpenCV</span>
+              <span>Computer Vision</span>
+              <span>NumPy</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-secondary btn-sm open-modal-btn" data-modal="modal-aircanvas"><i class="fa-solid fa-info-circle"></i> Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Flutter Mobile Application -->
+        <div class="project-card" data-category="aiml">
+          <div class="project-banner mobile-banner">
+            <div class="project-icon"><i class="fa-mobile-screen"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="project-category-tag">Mobile App • Cross-Platform</span>
+            <h3 class="project-title">Flutter Cross-Platform Mobile Application</h3>
+            <p class="project-short-desc">
+              Developed a clean, responsive cross-platform mobile user interface focusing on modular architecture, smooth navigation, and REST API endpoints for dynamic state management.
+            </p>
+            <div class="project-tech-stack">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>REST APIs</span>
+              <span>State Management</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-secondary btn-sm open-modal-btn" data-modal="modal-flutter"><i class="fa-solid fa-info-circle"></i> Details</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Interactive AI Health Report Analyzer Simulator -->
+  <section class="section demo-section" id="health-demo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle"><i class="fa-solid fa-bolt"></i> LIVE INTERACTIVE DEMO</span>
+        <h2 class="section-title">AI-Powered Health Report <span class="gradient-text">Analyzer & Tracker</span></h2>
+        <p class="section-desc">Experience the core functionality of my Hackathon project right inside this portfolio!</p>
+      </div>
+
+      <div class="demo-wrapper">
+        <div class="demo-sidebar">
+          <h3><i class="fa-solid fa-sliders"></i> Test Controls</h3>
+          <p class="demo-intro">Select a sample health report or simulate a document upload to see AI parameter extraction, reference matching, and graph visualization in action.</p>
+
+          <div class="demo-step">
+            <label>1. Select Patient Profile</label>
+            <select id="patient-select" class="form-input">
+              <option value="p1">Sachin Goswami (Male, Age 21, 68kg, 175cm)</option>
+              <option value="p2">Sample Patient A (Female, Age 45, Diabetic Pre-check)</option>
+              <option value="p3">Sample Patient B (Male, Age 58, Hypertension Check)</option>
+            </select>
+          </div>
+
+          <div class="demo-step">
+            <label>2. Load Medical Test Report</label>
+            <div class="sample-report-btns">
+              <button class="sample-btn active" data-report="blood"><i class="fa-solid fa-vial"></i> Complete Blood Count</button>
+              <button class="sample-btn" data-report="lipid"><i class="fa-solid fa-droplet"></i> Lipid Profile</button>
+              <button class="sample-btn" data-report="diabetic"><i class="fa-solid fa-cubes-stacked"></i> HbA1c / Diabetes</button>
+            </div>
+          </div>
+
+          <div class="demo-step">
+            <label>3. Or Upload Simulated PDF/Image</label>
+            <div class="upload-box" id="upload-box">
+              <i class="fa-solid fa-cloud-arrow-up"></i>
+              <span>Click or Drag Report File Here (PDF/PNG)</span>
+              <input type="file" id="report-file" accept="image/*,.pdf" class="file-input-hidden" />
+            </div>
+          </div>
+
+          <button id="run-ocr-btn" class="btn btn-glow btn-block"><i class="fa-solid fa-wand-magic-sparkles"></i> Extract & Analyze Report</button>
+        </div>
+
+        <div class="demo-main">
+          <!-- Loading overlay -->
+          <div id="demo-loading" class="demo-loading hidden">
+            <div class="spinner"></div>
+            <p><strong>Running AI OCR Engine...</strong> Parsing parameters & validating standard reference ranges for Age 21 (Male)...</p>
+          </div>
+
+          <div id="demo-results">
+            <!-- Health Summary Header -->
+            <div class="demo-results-header">
+              <div class="dr-patient-info">
+                <h4 id="dr-name">Patient: Sachin Rajendra Goswami</h4>
+                <p id="dr-details">Age: 21 | Gender: Male | Report Date: <span id="current-date">Today</span></p>
+              </div>
+              <div class="dr-health-score">
+                <span class="score-label">Overall Health Status</span>
+                <span class="score-badge status-normal" id="overall-status-badge">NORMAL</span>
+              </div>
+            </div>
+
+            <!-- Extracted Parameters Table -->
+            <div class="extracted-table-container">
+              <div class="table-header">
+                <h5><i class="fa-solid fa-list-check"></i> Extracted Medical Parameters (OCR + AI Matching)</h5>
+              </div>
+              <table class="extracted-table">
+                <thead>
+                  <tr>
+                    <th>Parameter Name</th>
+                    <th>Extracted Value</th>
+                    <th>Standard Reference Range</th>
+                    <th>Status Category</th>
+                  </tr>
+                </thead>
+                <tbody id="extracted-rows">
+                  <!-- JS populated -->
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Health Trends Graph & Advice Grid -->
+            <div class="demo-grid-2">
+              <div class="chart-card">
+                <h5><i class="fa-solid fa-chart-line"></i> Historical Health Parameter Trend</h5>
+                <div class="chart-container">
+                  <canvas id="healthChart"></canvas>
+                </div>
+              </div>
+
+              <div class="advice-card">
+                <h5><i class="fa-solid fa-user-doctor"></i> AI Lifestyle & Preventive Advice</h5>
+                <div class="advice-content" id="advice-content">
+                  <!-- JS populated -->
+                </div>
+                <div class="disclaimer-note">
+                  <i class="fa-solid fa-triangle-exclamation"></i>
+                  <span><strong>Medical Disclaimer:</strong> This AI report analysis is for informational awareness only and does not replace professional diagnosis from a certified doctor.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Reminders Widget -->
+            <div class="reminder-card">
+              <div class="reminder-header">
+                <div>
+                  <h5><i class="fa-solid fa-bell"></i> Smart Health Reminder Setup</h5>
+                  <p>Never miss a follow-up medical check-up</p>
+                </div>
+                <button id="set-reminder-btn" class="btn btn-primary btn-sm"><i class="fa-solid fa-clock"></i> Schedule Follow-up Reminder</button>
+              </div>
+              <div id="reminder-toast" class="reminder-toast hidden">
+                <i class="fa-solid fa-circle-check"></i> Reminder Scheduled! You will receive an alert for follow-up blood check in 30 days.
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Resume Section -->
+  <section class="section resume-section" id="resume">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">CURRICULUM VITAE</span>
+        <h2 class="section-title">My Professional <span class="gradient-text">Resume</span></h2>
+      </div>
+
+      <div class="resume-wrapper">
+        <div class="resume-actions-bar">
+          <span class="resume-updated"><i class="fa-solid fa-rotate"></i> Verified View • TE CSE (AI & ML) APSIT Thane</span>
+          <div class="r-btns">
+            <span class="resume-protected-badge"><i class="fa-solid fa-lock"></i> PDF Download Disabled</span>
+            <a href="#contact" class="btn btn-secondary btn-sm"><i class="fa-solid fa-envelope"></i> Contact Me</a>
+          </div>
+        </div>
+
+        <div class="resume-paper" id="resume-paper">
+          <div class="resume-header-block">
+            <h1 class="r-name">SACHIN RAJENDRA GOSWAMI</h1>
+            <p class="r-contact">
+              Mumbai / Thane, India &bull; 
+              <span><i class="fa-solid fa-envelope"></i> sachin.rgoswami007@gmail.com</span> &bull; 
+              <span><i class="fa-solid fa-phone"></i> +91-9324362165</span> &bull; 
+              <span>LinkedIn: sachingoswami</span> &bull; 
+              <span>GitHub: sachingoswami</span>
+            </p>
+          </div>
+
+          <hr class="r-divider" />
+
+          <!-- Resume Education -->
+          <div class="r-section">
+            <h3 class="r-section-title"><i class="fa-solid fa-graduation-cap"></i> EDUCATION</h3>
+            <div class="r-item">
+              <div class="r-item-head">
+                <strong>Bachelor of Engineering (B.E.) in Computer Science (AI & ML)</strong>
+                <span class="r-date">2025 – Present (TE - Third Year)</span>
+              </div>
+              <p class="r-sub">A. P. Shah Institute of Technology, Thane • Mumbai University, Mumbai, India</p>
+            </div>
+          </div>
+
+          <!-- Resume Technical Skills -->
+          <div class="r-section">
+            <h3 class="r-section-title"><i class="fa-solid fa-screwdriver-wrench"></i> TECHNICAL SKILLS</h3>
+            <table class="r-skills-table">
+              <tr>
+                <td><strong>Languages:</strong></td>
+                <td>C (Intermediate), Java (Basic), Python (Basic/AI), Dart, HTML5/CSS3/JavaScript</td>
+              </tr>
+              <tr>
+                <td><strong>Frameworks & Tools:</strong></td>
+                <td>Flutter (Intermediate), OpenCV, Git (Basic), Linux (Fedora), Chart.js, REST APIs</td>
+              </tr>
+              <tr>
+                <td><strong>Core CS Concepts:</strong></td>
+                <td>Data Structures & Algorithms, Operating Systems, Computer Networks</td>
+              </tr>
+              <tr>
+                <td><strong>Domains & Focus:</strong></td>
+                <td>AI / Machine Learning, Computer Vision, HealthTech Innovation, Web Engineering</td>
+              </tr>
+              <tr>
+                <td><strong>Creative & Design:</strong></td>
+                <td>Blender (Intermediate), Graphic Design (Basic), UI Prototyping</td>
+              </tr>
+            </table>
+          </div>
+
+          <!-- Resume Projects & Experience -->
+          <div class="r-section">
+            <h3 class="r-section-title"><i class="fa-solid fa-briefcase"></i> PROJECTS & FREELANCE EXPERIENCE</h3>
+
+            <!-- Freelance -->
+            <div class="r-item">
+              <div class="r-item-head">
+                <strong>Freelance Web Developer — A1 Padmavaiti Mobile Shop</strong>
+                <span class="r-date">Client Project</span>
+              </div>
+              <ul class="r-bullet-list">
+                <li>Designed and deployed a responsive commercial business website for A1 Padmavaiti Mobile Shop.</li>
+                <li>Implemented smartphone product displays, accessories catalog, repair service request workflow, and direct customer inquiry integration.</li>
+              </ul>
+            </div>
+
+            <!-- Hackathon 1 -->
+            <div class="r-item">
+              <div class="r-item-head">
+                <strong>AI-Powered Digital Health Report Analyzer & Tracker</strong>
+                <span class="r-date">Hackathon Innovation</span>
+              </div>
+              <ul class="r-bullet-list">
+                <li>Created a secure health record management app allowing patients to store, parse, and analyze lab reports via OCR data extraction.</li>
+                <li>Built automated reference-range matching (Normal, Needs Attention, Serious) and trend graph visualizations over time.</li>
+                <li>Integrated AI-generated lifestyle advice (diet, exercise, sleep) and smart follow-up reminder alerts.</li>
+              </ul>
+            </div>
+
+            <!-- Hackathon 2 -->
+            <div class="r-item">
+              <div class="r-item-head">
+                <strong>Intelligent Late-Night Eating & Habit Tracker</strong>
+                <span class="r-date">Hackathon Innovation</span>
+              </div>
+              <ul class="r-bullet-list">
+                <li>Architected an intelligent tracking system to analyze nocturnal eating patterns aimed at reducing Non-Communicable Diseases (NCDs like obesity, diabetes, heart disease).</li>
+                <li>Addressed critical health gap: <em>"Late-night eating leads to unhealthy lifestyles without awareness."</em></li>
+              </ul>
+            </div>
+
+            <!-- Air Canvas -->
+            <div class="r-item">
+              <div class="r-item-head">
+                <strong>Air Canvas — Computer Vision Virtual Board</strong>
+                <span class="r-date">Python, OpenCV</span>
+              </div>
+              <ul class="r-bullet-list">
+                <li>Designed and implemented a computer vision-based virtual drawing board allowing users to draw on-screen using hand gestures via webcam.</li>
+                <li>Utilized OpenCV color-tracking and contour detection algorithms to accurately track marker movement in real time.</li>
+              </ul>
+            </div>
+
+            <!-- Flutter Mobile App -->
+            <div class="r-item">
+              <div class="r-item-head">
+                <strong>Flutter Mobile Application</strong>
+                <span class="r-date">Flutter, Dart, REST APIs</span>
+              </div>
+              <ul class="r-bullet-list">
+                <li>Developed a clean, responsive cross-platform mobile user interface focusing on modular architecture and smooth navigation.</li>
+                <li>Integrated external API endpoints for dynamic state management and content delivery.</li>
+              </ul>
+            </div>
+
+          </div>
+
+          <!-- Strengths & Interests -->
+          <div class="r-section">
+            <h3 class="r-section-title"><i class="fa-solid fa-star"></i> CORE STRENGTHS & INTERESTS</h3>
+            <ul class="r-bullet-list inline-bullets">
+              <li><strong>Systems Programming:</strong> Exploring low-level software architectures, memory management, and performance optimization.</li>
+              <li><strong>AI & Cognitive Systems:</strong> Practical machine learning model implementation and intelligent application development.</li>
+              <li><strong>Project-Driven Execution:</strong> Practical hands-on mindset focused on building functional, end-to-end engineering projects.</li>
+              <li><strong>Self-Directed Learning:</strong> High aptitude for independently mastering new frameworks, languages, and tools.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">GET IN TOUCH</span>
+        <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+        <p class="section-desc">Have a freelance website project or an AI/ML idea? Drop a message!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact Details</h3>
+          <p>Feel free to reach out directly via email, phone, or social platforms.</p>
+
+          <div class="contact-methods">
+            <div class="cm-item">
+              <div class="cm-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span>Email Me</span>
+                <a href="mailto:sachin.rgoswami007@gmail.com">sachin.rgoswami007@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="cm-item">
+              <div class="cm-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span>Call / WhatsApp</span>
+                <a href="tel:+919324362165">+91 93243 62165</a>
+              </div>
+            </div>
+
+            <div class="cm-item">
+              <div class="cm-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span>Location</span>
+                <p>A. P. Shah Institute of Technology, Thane / Mumbai, India</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="connect-socials">
+            <h4>Connect On</h4>
+            <div class="social-pills">
+              <a href="https://linkedin.com/in/sachingoswami" target="_blank" class="social-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+              <a href="https://github.com/sachingoswami" target="_blank" class="social-pill"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <form id="contact-form" onsubmit="return false;">
+            <h3>Send a Message</h3>
+            
+            <div class="form-group">
+              <label for="c-name">Your Name</label>
+              <input type="text" id="c-name" class="form-input" placeholder="e.g. Rahul Sharma" required />
+            </div>
+
+            <div class="form-group">
+              <label for="c-email">Your Email</label>
+              <input type="email" id="c-email" class="form-input" placeholder="e.g. rahul@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="c-subject">Subject</label>
+              <select id="c-subject" class="form-input">
+                <option>Freelance Website Inquiry (e.g. Mobile Shop / E-Commerce)</option>
+                <option>AI / Machine Learning Collaboration</option>
+                <option>Hackathon Team / Hiring Opportunity</option>
+                <option>General Question</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="c-message">Message</label>
+              <textarea id="c-message" class="form-input" rows="4" placeholder="Tell me about your project or inquiry..." required></textarea>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn btn-primary btn-block"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          </form>
+          <div id="form-toast" class="form-toast hidden">
+            <i class="fa-solid fa-circle-check"></i> Thank you! Your message has been sent to Sachin Goswami.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modals for Project Deep-Dives -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <div id="modal-content" class="modal-content">
+        <!-- JS filled modal content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Sachin Rajendra Goswami. Built with HTML5, CSS3, JS & Passion.</p>
+      <p class="footer-sub">TE CSE (AI & ML) • A. P. Shah Institute of Technology, Thane</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

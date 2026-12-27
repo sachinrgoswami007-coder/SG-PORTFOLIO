@@ -110,8 +110,6 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
 The root route is rewritten to `/portfolio.html`, so it loads the main portfolio document.
 
 ## Available Scripts

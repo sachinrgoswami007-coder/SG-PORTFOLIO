@@ -20,6 +20,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
   <!-- Background Ambient Glow & Canvas Particles -->
   <canvas id="particle-canvas"></canvas>
   <div class="glow-orb orb-1"></div>
@@ -28,8 +31,8 @@
 
   <!-- Animated Engineering Gears Background -->
   <div class="gears-bg-container">
-    <div class="gear-layer gear-layer-right"></div>
-    <div class="gear-layer gear-layer-left"></div>
+    <div class="gear-layer gear-layer-right" id="gear-right"></div>
+    <div class="gear-layer gear-layer-left" id="gear-left"></div>
   </div>
 
   <!-- Navigation -->
@@ -43,7 +46,6 @@
         <a href="#about" class="nav-link">About</a>
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#projects" class="nav-link">Projects & Freelance</a>
-        <a href="#health-demo" class="nav-link demo-highlight"><i class="fa-solid fa-heart-pulse"></i> Live AI Health Demo</a>
         <a href="#resume" class="nav-link">Resume</a>
         <a href="#contact" class="nav-link nav-btn">Contact Me</a>
       </nav>
@@ -57,14 +59,14 @@
   <!-- Hero Section -->
   <section class="hero" id="hero">
     <div class="hero-container">
-      <div class="hero-content">
+      <div class="hero-content reveal-left">
         <div class="status-badge pulse">
           <span class="pulse-dot"></span>
           Available for AI/ML Projects & Web Development
         </div>
         
         <h1 class="hero-title">
-          Hi, I'm <span class="gradient-text">Sachin Goswami</span>
+          HELLO I'M <span class="gradient-text">SACHIN GOSWAMI</span>
         </h1>
         
         <p class="hero-subtitle">
@@ -96,7 +98,7 @@
         </div>
       </div>
 
-      <div class="hero-visual">
+      <div class="hero-visual reveal-right">
         <div class="profile-card-wrapper">
           <div class="profile-card">
             <div class="profile-header">
@@ -114,11 +116,11 @@
 
             <div class="stat-grid">
               <div class="stat-box">
-                <span class="stat-num" data-target="2">0</span>
+                <span class="stat-num" data-target="5">0</span>
                 <span class="stat-label">Hackathons</span>
               </div>
               <div class="stat-box">
-                <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+                <span class="stat-num" data-target="8">0</span><span class="stat-plus">+</span>
                 <span class="stat-label">Projects Built</span>
               </div>
               <div class="stat-box">
@@ -150,18 +152,29 @@
         </div>
       </div>
     </div>
+
+    <!-- Scroll Down Prompt Indicator -->
+    <div class="scroll-down-indicator">
+      <a href="#about" aria-label="Scroll Down">
+        <div class="mouse-icon">
+          <div class="wheel"></div>
+        </div>
+        <span>Scroll Down</span>
+        <i class="fa-solid fa-chevron-down scroll-arrow"></i>
+      </a>
+    </div>
   </section>
 
   <!-- About Section -->
   <section class="section about-section" id="about">
     <div class="container">
-      <div class="section-header">
+      <div class="section-header reveal">
         <span class="section-subtitle">BACKGROUND & PASSION</span>
         <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
       </div>
 
       <div class="about-grid">
-        <div class="about-card main-about">
+        <div class="about-card main-about reveal-left">
           <div class="about-portrait-wrapper">
             <img src="profile.jpg" alt="Sachin Rajendra Goswami Profile" class="about-portrait-img" />
             <div>
@@ -187,24 +200,24 @@
           </div>
         </div>
 
-        <div class="about-card pillars">
+        <div class="about-card pillars reveal-right">
           <h3><i class="fa-solid fa-compass"></i> Core Pillars & Focus</h3>
           <ul class="pillar-list">
-            <li>
+            <li class="reveal-scale delay-1">
               <div class="pillar-icon"><i class="fa-solid fa-microchip"></i></div>
               <div>
                 <strong>Systems & AI Integration</strong>
                 <p>Exploring machine learning models, computer vision pipelines, and system optimization.</p>
               </div>
             </li>
-            <li>
+            <li class="reveal-scale delay-2">
               <div class="pillar-icon"><i class="fa-solid fa-heart-circle-check"></i></div>
               <div>
                 <strong>HealthTech Innovation</strong>
                 <p>Creating digital health solutions that simplify medical reports, patient monitoring, and habit tracking.</p>
               </div>
             </li>
-            <li>
+            <li class="reveal-scale delay-3">
               <div class="pillar-icon"><i class="fa-solid fa-laptop-code"></i></div>
               <div>
                 <strong>Freelance & Client Delivery</strong>
@@ -220,13 +233,13 @@
   <!-- Skills Section -->
   <section class="section skills-section" id="skills">
     <div class="container">
-      <div class="section-header">
+      <div class="section-header reveal">
         <span class="section-subtitle">MY TOOLKIT</span>
         <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
       </div>
 
       <div class="skills-grid">
-        <div class="skill-category">
+        <div class="skill-category reveal-scale delay-1">
           <div class="skill-cat-header">
             <i class="fa-solid fa-code"></i>
             <h3>Languages</h3>
@@ -240,7 +253,7 @@
           </div>
         </div>
 
-        <div class="skill-category">
+        <div class="skill-category reveal-scale delay-2">
           <div class="skill-cat-header">
             <i class="fa-solid fa-cubes"></i>
             <h3>Frameworks & Tools</h3>
@@ -254,7 +267,7 @@
           </div>
         </div>
 
-        <div class="skill-category">
+        <div class="skill-category reveal-scale delay-3">
           <div class="skill-cat-header">
             <i class="fa-solid fa-layer-group"></i>
             <h3>Core CS & AI Domains</h3>
@@ -268,7 +281,7 @@
           </div>
         </div>
 
-        <div class="skill-category">
+        <div class="skill-category reveal-scale delay-4">
           <div class="skill-cat-header">
             <i class="fa-solid fa-palette"></i>
             <h3>Creative & 3D Design</h3>
@@ -286,24 +299,124 @@
   <!-- Projects Section -->
   <section class="section projects-section" id="projects">
     <div class="container">
-      <div class="section-header">
+      <div class="section-header reveal">
         <span class="section-subtitle">PORTFOLIO WORK</span>
         <h2 class="section-title">Featured <span class="gradient-text">Projects & Freelance Work</span></h2>
         <p class="section-desc">Including Hackathon Innovations & Client Solutions</p>
       </div>
 
       <!-- Filter Buttons -->
-      <div class="project-filters">
+      <div class="project-filters reveal">
         <button class="filter-btn active" data-filter="all">All Projects</button>
         <button class="filter-btn" data-filter="hackathon"><i class="fa-solid fa-trophy"></i> Hackathons</button>
         <button class="filter-btn" data-filter="freelance"><i class="fa-solid fa-store"></i> Freelance Work</button>
         <button class="filter-btn" data-filter="aiml"><i class="fa-solid fa-brain"></i> AI / Computer Vision</button>
+        <button class="filter-btn" data-filter="games"><i class="fa-solid fa-gamepad"></i> Games</button>
       </div>
 
       <div class="projects-grid">
 
-        <!-- Project 1: AI Health Report Analyzer (Hackathon 1) -->
-        <div class="project-card featured" data-category="hackathon aiml">
+        <!-- Project 1: SAYRA (JARVIS) Personal AI Assistant (GitHub Push: Dec 26, 2026) -->
+        <div class="project-card reveal-left delay-1" data-category="aiml">
+          <div class="project-banner jarvis-banner">
+            <div class="project-badge jarvis-badge"><i class="fa-solid fa-microchip"></i> JARVIS Personal AI</div>
+            <div class="project-icon"><i class="fa-solid fa-robot"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="project-category-tag">Agentic AI • Voice &amp; Vision • Dec 26, 2026</span>
+            <h3 class="project-title">SAYRA (JARVIS) — Personal AI Assistant</h3>
+            <p class="project-short-desc">
+              Modular, multilingual cross-platform personal AI assistant supporting Windows, Android, and Web across English, Hindi, Hinglish, and Marathi with dual-LLM routing and continuous personal memory.
+            </p>
+            <div class="project-highlights">
+              <div class="ph-item"><i class="fa-solid fa-brain"></i> Dual-LLM Brain (Gemini + Groq Failover)</div>
+              <div class="ph-item"><i class="fa-solid fa-microphone-lines"></i> "Hello SAYRA" Wake-Word &amp; Neural Voice</div>
+              <div class="ph-item"><i class="fa-solid fa-eye"></i> Multimodal Vision, OCR &amp; Dev/Study Modes</div>
+              <div class="ph-item"><i class="fa-solid fa-laptop-mobile"></i> Controlled Automation &amp; Cross-Device Sync</div>
+            </div>
+            <div class="project-tech-stack">
+              <span>Flutter / Dart</span>
+              <span>Python</span>
+              <span>FastAPI</span>
+              <span>PostgreSQL</span>
+              <span>Gemini &amp; Groq</span>
+              <span>Multimodal OCR</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/sachinrgoswami007-coder/MY-ASSISTANT" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+              <button class="btn btn-secondary btn-sm open-modal-btn" data-modal="modal-jarvis"><i class="fa-solid fa-info-circle"></i> Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: EcoSort v1 (GitHub Push: Dec 22, 2026) -->
+        <div class="project-card reveal-right delay-2" data-category="aiml">
+          <div class="project-banner ecosort-banner">
+            <div class="project-badge ecosort-badge"><i class="fa-solid fa-leaf"></i> AI Sustainability Platform</div>
+            <div class="project-icon"><i class="fa-solid fa-recycle"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="project-category-tag">AI Vision • Full-Stack • Dec 22, 2026</span>
+            <h3 class="project-title">EcoSort v1 — AI Waste Management Platform</h3>
+            <p class="project-short-desc">
+              AI-powered environmental platform combining Google Gemini Vision waste scanning, responsible disposal guidance, eco-communities, cleaning drives, and gamified rewards to drive collective sustainability.
+            </p>
+            <div class="project-highlights">
+              <div class="ph-item"><i class="fa-solid fa-camera"></i> Gemini Vision AI Waste Scanner &amp; Bin Guide</div>
+              <div class="ph-item"><i class="fa-solid fa-users"></i> Eco Communities &amp; Cleaning Drives</div>
+              <div class="ph-item"><i class="fa-solid fa-award"></i> Gamified Points, Badges &amp; Leaderboards</div>
+              <div class="ph-item"><i class="fa-solid fa-book-open"></i> Recycling Guides &amp; Nearby Activities</div>
+            </div>
+            <div class="project-tech-stack">
+              <span>Next.js</span>
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Tailwind CSS</span>
+              <span>Supabase</span>
+              <span>Gemini Vision</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://ecosort-v1-ofqb.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-glow btn-sm"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+              <a href="https://github.com/sachinrgoswami007-coder/Ecosort-v1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+              <button class="btn btn-secondary btn-sm open-modal-btn" data-modal="modal-ecosort"><i class="fa-solid fa-info-circle"></i> Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Turbo Pocket Arcade (GitHub Push: Dec 21, 2026) -->
+        <div class="project-card reveal-left delay-3" data-category="games">
+          <div class="project-banner games-banner">
+            <div class="project-badge games-badge"><i class="fa-solid fa-gamepad"></i> 4-in-1 HTML5 Game Suite</div>
+            <div class="project-icon"><i class="fa-solid fa-trophy"></i></div>
+          </div>
+          <div class="project-body">
+            <span class="project-category-tag">Game Dev • HTML5 Canvas • Dec 21, 2026</span>
+            <h3 class="project-title">Turbo Pocket Arcade (Games Collection)</h3>
+            <p class="project-short-desc">
+              A suite of 4 standalone, zero-dependency HTML5 arcade games engineered for 60 FPS gameplay across mobile touchscreens and desktop browsers with procedural Web Audio SFX and CrazyGames/Vercel readiness.
+            </p>
+            <div class="project-highlights">
+              <div class="ph-item"><i class="fa-solid fa-car-side"></i> Turbo Apex — 4-Lane Highway Car Racing</div>
+              <div class="ph-item"><i class="fa-solid fa-motorcycle"></i> Moto Wheelie Rush — Stunts &amp; 360° Backflips</div>
+              <div class="ph-item"><i class="fa-solid fa-hashtag"></i> Neon O-X — Minimax AI &amp; ∞ 3-Mark Mode</div>
+              <div class="ph-item"><i class="fa-solid fa-coins"></i> Golden Flip Coin — 3D Physics &amp; 3.0x Streaks</div>
+            </div>
+            <div class="project-tech-stack">
+              <span>HTML5 Canvas</span>
+              <span>JavaScript ES6+</span>
+              <span>CSS3</span>
+              <span>Web Audio API</span>
+              <span>CrazyGames / Vercel</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/sachinrgoswami007-coder/turbo-pocket-arcade" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+              <button class="btn btn-secondary btn-sm open-modal-btn" data-modal="modal-games"><i class="fa-solid fa-info-circle"></i> Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: AI Health Report Analyzer (Hackathon 1) -->
+        <div class="project-card featured reveal-scale delay-4" data-category="hackathon aiml">
           <div class="project-banner hackathon-banner">
             <div class="project-badge hackathon-badge"><i class="fa-solid fa-trophy"></i> Hackathon Innovation #1</div>
             <div class="project-icon"><i class="fa-solid fa-file-medical-pulse"></i></div>
@@ -346,8 +459,8 @@
           </div>
         </div>
 
-        <!-- Project 2: Late-Night Eating & Lifestyle Tracker (Hackathon 2) -->
-        <div class="project-card featured" data-category="hackathon aiml">
+        <!-- Project 5: Late-Night Eating & Lifestyle Tracker (Hackathon 2) -->
+        <div class="project-card featured reveal-scale delay-5" data-category="hackathon aiml">
           <div class="project-banner hackathon-banner-2">
             <div class="project-badge hackathon-badge"><i class="fa-solid fa-trophy"></i> Hackathon Innovation #2</div>
             <div class="project-icon"><i class="fa-solid fa-utensils"></i></div>
@@ -387,8 +500,8 @@
           </div>
         </div>
 
-        <!-- Project 3: A1 Padmavaiti Mobile Shop (Freelance) -->
-        <div class="project-card client-project" data-category="freelance">
+        <!-- Project 6: A1 Padmavaiti Mobile Shop (Freelance) -->
+        <div class="project-card client-project reveal-scale delay-1" data-category="freelance">
           <div class="project-banner freelance-banner">
             <div class="project-badge freelance-badge"><i class="fa-solid fa-star"></i> Client Freelance Website</div>
             <div class="project-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
@@ -421,8 +534,8 @@
           </div>
         </div>
 
-        <!-- Project 4: Air Canvas -->
-        <div class="project-card" data-category="aiml">
+        <!-- Project 7: Air Canvas -->
+        <div class="project-card reveal-scale delay-2" data-category="aiml">
           <div class="project-banner aiml-banner">
             <div class="project-icon"><i class="fa-solid fa-paintbrush"></i></div>
           </div>
@@ -444,8 +557,8 @@
           </div>
         </div>
 
-        <!-- Project 5: Flutter Mobile Application -->
-        <div class="project-card" data-category="aiml">
+        <!-- Project 8: Flutter Mobile Application -->
+        <div class="project-card reveal-scale delay-3" data-category="aiml">
           <div class="project-banner mobile-banner">
             <div class="project-icon"><i class="fa-mobile-screen"></i></div>
           </div>
@@ -474,13 +587,13 @@
   <!-- Live Interactive AI Health Report Analyzer Simulator -->
   <section class="section demo-section" id="health-demo">
     <div class="container">
-      <div class="section-header">
+      <div class="section-header reveal">
         <span class="section-subtitle"><i class="fa-solid fa-bolt"></i> LIVE INTERACTIVE DEMO</span>
         <h2 class="section-title">AI-Powered Health Report <span class="gradient-text">Analyzer & Tracker</span></h2>
         <p class="section-desc">Experience the core functionality of my Hackathon project right inside this portfolio!</p>
       </div>
 
-      <div class="demo-wrapper">
+      <div class="demo-wrapper reveal-scale">
         <div class="demo-sidebar">
           <h3><i class="fa-solid fa-sliders"></i> Test Controls</h3>
           <p class="demo-intro">Select a sample health report or simulate a document upload to see AI parameter extraction, reference matching, and graph visualization in action.</p>
@@ -599,12 +712,12 @@
   <!-- Interactive Resume Section -->
   <section class="section resume-section" id="resume">
     <div class="container">
-      <div class="section-header">
+      <div class="section-header reveal">
         <span class="section-subtitle">CURRICULUM VITAE</span>
         <h2 class="section-title">My Professional <span class="gradient-text">Resume</span></h2>
       </div>
 
-      <div class="resume-wrapper">
+      <div class="resume-wrapper reveal-scale">
         <div class="resume-actions-bar">
           <span class="resume-updated"><i class="fa-solid fa-rotate"></i> Verified View • TE CSE (AI & ML) APSIT Thane</span>
           <div class="r-btns">
@@ -752,14 +865,14 @@
   <!-- Contact Section -->
   <section class="section contact-section" id="contact">
     <div class="container">
-      <div class="section-header">
+      <div class="section-header reveal">
         <span class="section-subtitle">GET IN TOUCH</span>
         <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
         <p class="section-desc">Have a freelance website project or an AI/ML idea? Drop a message!</p>
       </div>
 
       <div class="contact-grid">
-        <div class="contact-info">
+        <div class="contact-info reveal-left">
           <h3>Contact Details</h3>
           <p>Feel free to reach out directly via email, phone, or social platforms.</p>
 
@@ -798,7 +911,7 @@
           </div>
         </div>
 
-        <div class="contact-form-card">
+        <div class="contact-form-card reveal-right">
           <form id="contact-form" onsubmit="return false;">
             <h3>Send a Message</h3>
             

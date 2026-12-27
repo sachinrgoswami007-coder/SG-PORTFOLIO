@@ -616,6 +616,49 @@ document.addEventListener('DOMContentLoaded', () => {
           <li>Smooth UI transitions and responsive layout across iOS and Android viewports.</li>
         </ul>
       `
+    },
+    'modal-games': {
+      title: "Turbo Pocket Arcade — 4-in-1 HTML5 Game Suite",
+      tag: "GAME DEV • HTML5 CANVAS • PROCEDURAL WEB AUDIO • ZERO DEPENDENCIES",
+      body: `
+        <p><strong>Overview:</strong> A collection of 4 standalone, zero-dependency HTML5 arcade games engineered for instant 60 FPS gameplay across mobile touchscreens and desktop browsers, ready for CrazyGames.io and Vercel deployment.</p>
+        <h4>Included Arcade Titles:</h4>
+        <ul>
+          <li><strong>Turbo Apex (<code>car-racing/</code>):</strong> 4-lane highway car racing with Near-Miss combos (+30 pts), Nitro Smash shields, and coin pickups.</li>
+          <li><strong>Moto Wheelie Rush (<code>bike-racing/</code>):</strong> Stunt motorbike runner with ramp launches, wheelies, 360° mid-air backflips, and Turbo Smash.</li>
+          <li><strong>Neon O-X (<code>ox-game/</code>):</strong> Strategy Tic-Tac-Toe featuring Chill &amp; Smart Minimax AI, 2-Player Pass &amp; Play, and an ∞ 3-Mark Infinity Mode that eliminates draws.</li>
+          <li><strong>Golden Flip Coin (<code>flip-coin/</code>):</strong> Swipe-to-flick 3D coin physics, virtual coin wagers, and win-streak multipliers up to 3.0x.</li>
+        </ul>
+        <p><strong>Technical Highlights:</strong> High-DPI Canvas scaling, real-time procedural Web Audio SFX (<code>audio.js</code>), <code>localStorage</code> persistence, and <code>100dvh</code> touch-locked ergonomics.</p>
+      `
+    },
+    'modal-ecosort': {
+      title: "EcoSort v1 — AI-Powered Waste Management & Sustainability Platform",
+      tag: "AI SUSTAINABILITY • NEXT.JS • TYPESCRIPT • SUPABASE • GEMINI VISION",
+      body: `
+        <p><strong>Vision:</strong> <em>"Making waste segregation smarter. Making sustainability a community effort."</em> EcoSort combines AI-based waste identification, responsible disposal recommendations, environmental communities, and gamified action.</p>
+        <h4>Core Modules &amp; Features:</h4>
+        <ul>
+          <li><strong>AI Waste Scanner:</strong> Upload or capture waste images analyzed with Google Gemini Vision to identify waste categories, recommended disposal bins, and recyclability confidence scores with scan history.</li>
+          <li><strong>Eco Community &amp; Cleaning Drives:</strong> Public/private sustainability groups, cleaning drive event registrations, attendance tracking, and before-and-after activity evidence verification.</li>
+          <li><strong>Rewards &amp; Gamification:</strong> Earn points, unlock badges, join challenges, and climb individual &amp; community leaderboards.</li>
+          <li><strong>Recycling Guides &amp; Admin Dashboard:</strong> Educational waste segregation &amp; e-waste quizzes, nearby activity search, and platform moderation tools.</li>
+        </ul>
+      `
+    },
+    'modal-jarvis': {
+      title: "SAYRA (JARVIS) — Multilingual Cross-Platform AI Personal Assistant",
+      tag: "AGENTIC AI • FLUTTER + FASTAPI • GEMINI & GROQ • VOICE & VISION",
+      body: `
+        <p><strong>Overview:</strong> SAYRA is a modular, multilingual personal AI assistant built with <strong>Flutter, Python FastAPI, and PostgreSQL/SQLite</strong>, supporting Windows, Android, and Web across English, Hindi, Hinglish, and Marathi.</p>
+        <h4>Architecture &amp; Capabilities:</h4>
+        <ul>
+          <li><strong>Dual-LLM Brain &amp; Failover:</strong> Google Gemini primary model with Groq secondary automatic failover and intelligent language routing.</li>
+          <li><strong>Voice &amp; Wake-Word Engine:</strong> <code>"Hello SAYRA"</code> wake-word detection, natural <code>en-IN</code> / <code>hi-IN</code> neural TTS, STT, waveform UI, and barge-in interruption support.</li>
+          <li><strong>Multimodal Camera &amp; Vision:</strong> Scene understanding, Optical Character Recognition (OCR), document/chart analysis, and multi-turn visual Q&amp;A.</li>
+          <li><strong>Continuous Personal Memory &amp; Modes:</strong> Hybrid semantic + lexical long-term memory, Developer Mode (GitHub &amp; docs), Research Mode (verified citations), Study Mode (PDF flashcards &amp; quizzes), and authenticated Windows/Android sync.</li>
+        </ul>
+      `
     }
   };
 

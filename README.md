@@ -1,9 +1,12 @@
 # Sachin Rajendra Goswami — Portfolio
 
+[![Live Portfolio](https://img.shields.io/badge/LIVE%20PORTFOLIO-Visit%20Site-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://sg-portfolio-flax-chi.vercel.app/)
 [![Next.js](https://img.shields.io/badge/Next.js-16.3.3-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.2.8-149ECA?logo=react&logoColor=white)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
+> **Live Website:** **[https://sg-portfolio-flax-chi.vercel.app/](https://sg-portfolio-flax-chi.vercel.app/)**
 
 A personal portfolio and project showcase for **Sachin Rajendra Goswami**, a CSE (Artificial Intelligence & Machine Learning) engineering student and developer based in Thane, India.
 
@@ -21,6 +24,9 @@ The website presents Sachin's profile, technical skills, education, featured pro
 
 ## Featured Work
 
+- **SAYRA (JARVIS) — Personal AI Assistant** — multilingual cross-platform AI assistant (Flutter + Python FastAPI + PostgreSQL, Dual-LLM Gemini & Groq, voice wake-word, vision OCR, continuous memory)
+- **EcoSort v1 — AI Waste Management Platform** — Next.js, Supabase, and Google Gemini Vision waste scanner, eco-communities, cleaning drives, and gamified rewards
+- **Turbo Pocket Arcade (Games Collection)** — 4 standalone zero-dependency HTML5 Canvas arcade games (*Turbo Apex*, *Moto Wheelie Rush*, *Neon O-X*, *Golden Flip Coin*)
 - **AI-Powered Digital Health Report Analyzer & Patient Health Tracker** — OCR-based report extraction, age/gender reference matching, health trends, personalized guidance, and reminders
 - **Intelligent Late-Night Eating & Lifestyle Habit Tracker** — behavioral pattern tracking and preventive NCD risk insights
 - **A1 Padmavaiti Mobile Shop** — responsive freelance website for a mobile retail and repair business

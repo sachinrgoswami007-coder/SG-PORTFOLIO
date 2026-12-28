@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
       draw() {
         ctx.beginPath();
         ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(99, 102, 241, ${this.alpha})`;
+        ctx.fillStyle = `rgba(245, 158, 11, ${this.alpha * 0.65})`;
         ctx.fill();
       }
     }
@@ -114,10 +114,10 @@ document.addEventListener('DOMContentLoaded', () => {
       scrollSpeedFactor *= 0.92; // Decay speed boost
 
       // Draw background gear wheels
-      drawCanvasGear(width * 0.88, height * 0.22, 100, 12, 12, gearAngle, 'rgba(6, 182, 212, 0.35)');
-      drawCanvasGear(width * 0.88 + 145, height * 0.22 + 105, 65, 8, 8, -gearAngle * 1.54, 'rgba(16, 185, 129, 0.3)');
-      drawCanvasGear(width * 0.1, height * 0.78, 120, 14, 14, -gearAngle * 0.8, 'rgba(99, 102, 241, 0.3)');
-      drawCanvasGear(width * 0.1 + 175, height * 0.78 - 90, 75, 9, 9, gearAngle * 1.28, 'rgba(236, 72, 153, 0.25)');
+      drawCanvasGear(width * 0.88, height * 0.22, 100, 12, 12, gearAngle, 'rgba(245, 158, 11, 0.16)');
+      drawCanvasGear(width * 0.88 + 145, height * 0.22 + 105, 65, 8, 8, -gearAngle * 1.54, 'rgba(217, 119, 6, 0.14)');
+      drawCanvasGear(width * 0.1, height * 0.78, 120, 14, 14, -gearAngle * 0.8, 'rgba(148, 163, 184, 0.12)');
+      drawCanvasGear(width * 0.1 + 175, height * 0.78 - 90, 75, 9, 9, gearAngle * 1.28, 'rgba(245, 158, 11, 0.12)');
 
       // Draw particles & connect lines
       for (let i = 0; i < particles.length; i++) {
@@ -133,7 +133,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ctx.beginPath();
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.strokeStyle = `rgba(99, 102, 241, ${0.15 * (1 - dist / 120)})`;
+            ctx.strokeStyle = `rgba(245, 158, 11, ${0.1 * (1 - dist / 120)})`;
             ctx.lineWidth = 0.6;
             ctx.stroke();
           }
@@ -327,8 +327,8 @@ document.addEventListener('DOMContentLoaded', () => {
           {
             label: "Hemoglobin (g/dL)",
             data: [14.1, 14.8, 15.0, 15.2],
-            borderColor: '#10b981',
-            backgroundColor: 'rgba(16, 185, 129, 0.1)',
+            borderColor: '#F59E0B',
+            backgroundColor: 'rgba(245, 158, 11, 0.1)',
             tension: 0.3,
             fill: true
           }

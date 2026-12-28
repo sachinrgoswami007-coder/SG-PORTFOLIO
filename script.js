@@ -693,32 +693,102 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* --------------------------------------------------------------------------
-     8. Contact Form Simulator
+     8. Contact Form Email Delivery (FormSubmit -> sachin.rgoswami007@gmail.com)
      -------------------------------------------------------------------------- */
   const contactForm = document.getElementById('contact-form');
   const formToast = document.getElementById('form-toast');
+  const CONTACT_ENDPOINT = 'https://formsubmit.co/ajax/sachin.rgoswami007@gmail.com';
+
+  function showFormToast(text, isError = false) {
+    if (!formToast) return;
+    formToast.textContent = '';
+
+    const icon = document.createElement('i');
+    icon.className = isError
+      ? 'fa-solid fa-triangle-exclamation'
+      : 'fa-solid fa-circle-check';
+    formToast.appendChild(icon);
+
+    const msgSpan = document.createElement('span');
+    msgSpan.textContent = ` ${text}`;
+    if (isError) {
+      msgSpan.append(' You can also email ');
+      const mailLink = document.createElement('a');
+      mailLink.href = 'mailto:sachin.rgoswami007@gmail.com';
+      mailLink.textContent = 'sachin.rgoswami007@gmail.com';
+      msgSpan.appendChild(mailLink);
+      msgSpan.append('.');
+    }
+    formToast.appendChild(msgSpan);
+
+    formToast.classList.toggle('error', isError);
+    formToast.classList.remove('hidden');
+
+    setTimeout(() => {
+      formToast.classList.add('hidden');
+    }, 6000);
+  }
 
   if (contactForm && formToast) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
+
+      const honey = document.getElementById('c-honey')?.value?.trim() || '';
+      if (honey) return;
+
+      const name = document.getElementById('c-name')?.value?.trim() || '';
+      const email = document.getElementById('c-email')?.value?.trim() || '';
+      const subject = document.getElementById('c-subject')?.value?.trim() || 'Portfolio Inquiry';
+      const message = document.getElementById('c-message')?.value?.trim() || '';
+
+      if (!name || !email || !message) {
+        showFormToast('Please fill in your name, email, and message.', true);
+        return;
+      }
+
       const submitBtn = document.getElementById('submit-btn');
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
       }
 
-      setTimeout(() => {
+      try {
+        const response = await fetch(CONTACT_ENDPOINT, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            name,
+            email,
+            inquiry_type: subject,
+            message,
+            _subject: `Portfolio Message: ${subject} (from ${name})`,
+            _replyto: email,
+            _template: 'table',
+            _honey: ''
+          })
+        });
+
+        const data = await response.json().catch(() => ({}));
+        const ok = response.ok && (data.success === true || data.success === 'true');
+
+        if (!ok) {
+          throw new Error(data.message || 'Could not deliver message right now.');
+        }
+
+        contactForm.reset();
+        showFormToast('Thank you! Your message has been sent to Sachin Goswami.');
+      } catch (err) {
+        const detail = err instanceof Error && err.message ? err.message : 'Unable to send right now.';
+        showFormToast(detail, true);
+      } finally {
         if (submitBtn) {
           submitBtn.disabled = false;
           submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Send Message';
         }
-        contactForm.reset();
-        formToast.classList.remove('hidden');
-
-        setTimeout(() => {
-          formToast.classList.add('hidden');
-        }, 5000);
-      }, 800);
+      }
     });
   }
 

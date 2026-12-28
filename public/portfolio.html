@@ -92,7 +92,7 @@
 
         <div class="hero-socials">
           <a href="https://github.com/sachingoswami" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://linkedin.com/in/sachingoswami" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.linkedin.com/in/sachin-goswami-bb6616378" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
           <a href="mailto:sachin.rgoswami007@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
           <a href="tel:+919324362165" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
         </div>
@@ -733,7 +733,7 @@
               Mumbai / Thane, India &bull; 
               <span><i class="fa-solid fa-envelope"></i> sachin.rgoswami007@gmail.com</span> &bull; 
               <span><i class="fa-solid fa-phone"></i> +91-9324362165</span> &bull; 
-              <span>LinkedIn: sachingoswami</span> &bull; 
+              <span>LinkedIn: sachin-goswami-bb6616378</span> &bull; 
               <span>GitHub: sachingoswami</span>
             </p>
           </div>
@@ -905,29 +905,30 @@
           <div class="connect-socials">
             <h4>Connect On</h4>
             <div class="social-pills">
-              <a href="https://linkedin.com/in/sachingoswami" target="_blank" class="social-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+              <a href="https://www.linkedin.com/in/sachin-goswami-bb6616378" target="_blank" rel="noopener noreferrer" class="social-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
               <a href="https://github.com/sachingoswami" target="_blank" class="social-pill"><i class="fa-brands fa-github"></i> GitHub</a>
             </div>
           </div>
         </div>
 
         <div class="contact-form-card reveal-right">
-          <form id="contact-form" onsubmit="return false;">
+          <form id="contact-form">
             <h3>Send a Message</h3>
+            <input type="text" id="c-honey" name="_honey" style="display: none;" tabindex="-1" autocomplete="off" />
             
             <div class="form-group">
               <label for="c-name">Your Name</label>
-              <input type="text" id="c-name" class="form-input" placeholder="e.g. Rahul Sharma" required />
+              <input type="text" id="c-name" name="name" class="form-input" placeholder="e.g. Rahul Sharma" required />
             </div>
 
             <div class="form-group">
               <label for="c-email">Your Email</label>
-              <input type="email" id="c-email" class="form-input" placeholder="e.g. rahul@example.com" required />
+              <input type="email" id="c-email" name="email" class="form-input" placeholder="e.g. rahul@example.com" required />
             </div>
 
             <div class="form-group">
               <label for="c-subject">Subject</label>
-              <select id="c-subject" class="form-input">
+              <select id="c-subject" name="subject" class="form-input">
                 <option>Freelance Website Inquiry (e.g. Mobile Shop / E-Commerce)</option>
                 <option>AI / Machine Learning Collaboration</option>
                 <option>Hackathon Team / Hiring Opportunity</option>
@@ -937,7 +938,7 @@
 
             <div class="form-group">
               <label for="c-message">Message</label>
-              <textarea id="c-message" class="form-input" rows="4" placeholder="Tell me about your project or inquiry..." required></textarea>
+              <textarea id="c-message" name="message" class="form-input" rows="4" placeholder="Tell me about your project or inquiry..." required></textarea>
             </div>
 
             <button type="submit" id="submit-btn" class="btn btn-primary btn-block"><i class="fa-solid fa-paper-plane"></i> Send Message</button>

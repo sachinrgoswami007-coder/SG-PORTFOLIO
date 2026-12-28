@@ -1810,6 +1810,17 @@ textarea.form-input {
   gap: 0.5rem;
 }
 
+.form-toast.error {
+  background: rgba(239, 68, 68, 0.18);
+  border-color: rgba(239, 68, 68, 0.45);
+  color: #fca5a5;
+}
+
+.form-toast.error a {
+  color: #fff;
+  text-decoration: underline;
+}
+
 /* Modals */
 .modal-backdrop {
   position: fixed;

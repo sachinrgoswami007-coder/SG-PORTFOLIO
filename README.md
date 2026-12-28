@@ -144,7 +144,7 @@ An internet connection is required for these assets to load in the default confi
 
 - **Email:** [sachin.rgoswami007@gmail.com](mailto:sachin.rgoswami007@gmail.com)
 - **Phone / WhatsApp:** [+91 93243 62165](tel:+919324362165)
-- **LinkedIn:** [linkedin.com/in/sachingoswami](https://linkedin.com/in/sachingoswami)
+- **LinkedIn:** [linkedin.com/in/sachin-goswami-bb6616378](https://www.linkedin.com/in/sachin-goswami-bb6616378)
 - **GitHub:** [github.com/sachingoswami](https://github.com/sachingoswami)
 - **Location:** Thane / Mumbai, India
 
